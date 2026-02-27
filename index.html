@@ -129,7 +129,90 @@ const COLORS = {"Blues":["#003087","#FFFFFF"],"Brumbies":["#002B5C","#FFD700"],"
 const GAMES = [{"r":"3","dt":"27 Feb 2026","t1":"Moana Pasifika","t2":"Force","v":"Navigation Homes Stadium","ko":"19:05","fav":"Moana Pasifika","lh":5.5,"ph":64.5,"day":"Friday"},{"r":"3","dt":"27 Feb 2026","t1":"Reds","t2":"Highlanders","v":"Suncorp Stadium","ko":"19:35","fav":"Reds","lh":3.5,"ph":52.5,"day":"Friday"},{"r":"3","dt":"28 Feb 2026","t1":"Drua","t2":"Hurricanes","v":"Churchill Park","ko":"15:05","fav":"Hurricanes","lh":12.5,"ph":52.5,"day":"Saturday"},{"r":"3","dt":"28 Feb 2026","t1":"Chiefs","t2":"Crusaders","v":"FMG Stadium","ko":"19:05","fav":"Chiefs","lh":8.5,"ph":54.5,"day":"Saturday"},{"r":"3","dt":"28 Feb 2026","t1":"Brumbies","t2":"Blues","v":"GIO Stadium","ko":"19:35","fav":"Brumbies","lh":5.5,"ph":55.5,"day":"Saturday"}];
 const TEAM_COUNTRY = {"Crusaders":"NZ","Chiefs":"NZ","Brumbies":"AUS","Blues":"NZ","Hurricanes":"NZ","Reds":"AUS","Waratahs":"AUS","Highlanders":"NZ","Force":"AUS"};
 const VENUE_COUNTRY = {"Apollo Projects Stadium":"NZ","FMG Stadium":"NZ","GIO Stadium":"AUS","Eden Park":"NZ","Sky Stadium":"NZ","Suncorp Stadium":"AUS","Forsyth Barr Stadium":"NZ","HBF Park":"AUS","Churchill Park":"FIJI","North Harbour Stadium":"NZ","Allianz Stadium":"AUS","HFC Bank Stadium":"FIJI","Blake Park":"NZ","Navigation Homes Stadium":"NZ","Teufaiva Stadium":"TONGA","McLean Park":"NZ","Go Media Stadium":"NZ","AAMI Park":"AUS","Okara Park":"NZ","Arena Manawatu":"NZ","Yarrow Stadium":"NZ","Queensland Country Bank Stadium":"AUS","Apia Park":"SAMOA","Rugby Park Stadium":"NZ","Leichhardt Oval":"AUS","CommBank Stadium":"AUS","Cbus Super Stadium":"AUS","Sydney Cricket Ground":"AUS","Wakatipu Rugby Club":"NZ","Sunshine Coast Stadium":"AUS","4 Pines Park":"AUS","WIN Stadium":"AUS","Accor Stadium":"AUS","McDonald Jones Stadium":"AUS","Marvel Stadium":"AUS","Trafalgar Park":"NZ","QBE Stadium":"NZ","AMI Stadium":"NZ","Rotorua International Stadium":"NZ","Newlands Stadium":"NZ","Growers Stadium":"NZ","Baypark Stadium":"NZ","Fraser Park":"NZ","Carisbrook":"NZ","Twickenham":"ENG","Queenstown Events Centre Oval":"NZ","Ballymore Stadium":"AUS","Subiaco Oval":"AUS","Jade Stadium":"NZ","Dairy Farmers Stadium":"AUS","Owen Delany Park":"NZ","Tauranga Domain":"NZ","Athletic Park":"NZ","Manuka Oval":"AUS","HIF Health Insurance Oval":"AUS"};
-const TSM_RAW = [["2/13/2026","1","HIGHLANDERS","CRUSADERS","FIRST","1ST","Caleb Tangitau","Right Wing","Set Piece"],["2/13/2026","1","CRUSADERS","HIGHLANDERS","ATS","1ST","Noah Hotham","Halfback","Pick & Go"],["2/13/2026","1","HIGHLANDERS","CRUSADERS","ATS","2ND","Angus Taavao","Bench Fwd","One off the Ruck"],["2/13/2026","1","HIGHLANDERS","CRUSADERS","ATS","2ND","Jonah Lowe","Outside Centre","Hands"],["2/13/2026","1","CRUSADERS","HIGHLANDERS","LAST","2ND","Will Jordan","Bench Back","Set Piece"],["2/13/2026","1","WARATAHS","REDS","FIRST","1ST","Clem Halaholo","Flanker","Pick & Go"],["2/13/2026","1","REDS","WARATAHS","ATS","1ST","Tim Ryan","Left Wing","Kick"],["2/13/2026","1","WARATAHS","REDS","ATS","1ST","Max Jorgensen","Left Wing","Counter Attack"],["2/13/2026","1","REDS","WARATAHS","ATS","2ND","Joe Brial","Flanker","Hands"],["2/13/2026","1","WARATAHS","REDS","ATS","2ND","Isaac Kailea","Bench Fwd","One off the Ruck"],["2/13/2026","1","WARATAHS","REDS","ATS","2ND","Max Jorgensen","Left Wing","Kick"],["2/13/2026","1","WARATAHS","REDS","LAST","2ND","Teddy Wilson","Bench Back","Pick & Go"],["2/14/2026","1","CHIEFS","BLUES","FIRST","1ST","Tupou Vaai","2nd Row","One off the Ruck"],["2/14/2026","1","BLUES","CHIEFS","ATS","1ST","Zarn Sullivan","Fullback","One off the Ruck"],["2/14/2026","1","BLUES","CHIEFS","ATS","2ND","Dalton Papalii","Flanker","One off the Ruck"],["2/14/2026","1","CHIEFS","BLUES","ATS","2ND","Samisoni Taukeiaho","Hooker","Line Out"],["2/14/2026","1","CHIEFS","BLUES","LAST","2ND","Cortez Ratima","Bench Back","Short Ball"],["2/14/2026","1","MOANA PASIFIKA","DRUA","FIRST","1ST","Semisi Tupou Taeiloa","Number 8","Pick & Go"],["2/14/2026","1","MOANA PASIFIKA","DRUA","ATS","1ST","Miracle Faiilagi","Flanker","One off the Ruck"],["2/14/2026","1","MOANA PASIFIKA","DRUA","ATS","1ST","Miracle Faiilagi","Flanker","Line Out"],["2/14/2026","1","DRUA","MOANA PASIFIKA","ATS","1ST","Tuidraki Samusamuvodre","Outside Centre","One off the Ruck"],["2/14/2026","1","MOANA PASIFIKA","DRUA","ATS","1ST","Tevita Ofa","Right Wing","Set Piece"],["2/14/2026","1","DRUA","MOANA PASIFIKA","ATS","1ST","Kitione Salawa","Flanker","Hands"],["2/14/2026","1","MOANA PASIFIKA","DRUA","ATS","2ND","Miracle Faiilagi","Flanker","Hands"],["2/14/2026","1","DRUA","MOANA PASIFIKA","ATS","2ND","Ilaisa Droasese","Fullback","Hands"],["2/14/2026","1","DRUA","MOANA PASIFIKA","ATS","2ND","Temo Mayanavanua","2nd Row","One off the Ruck"],["2/14/2026","1","MOANA PASIFIKA","DRUA","LAST","2ND","Ofa Tauatevalu","Bench Fwd","Pick & Go"],["2/14/2026","1","FORCE","BRUMBIES","FIRST","1ST","Vaiolini Ekuasi","Flanker","Pick & Go"],["2/14/2026","1","BRUMBIES","FORCE","ATS","1ST","Charlie Cale","Number 8","Hands"],["2/14/2026","1","BRUMBIES","FORCE","ATS","1ST","Declan Meredith","Flyhalf","One off the Ruck"],["2/14/2026","1","BRUMBIES","FORCE","ATS","2ND","Rhys Van Nek","Prop","One off the Ruck"],["2/14/2026","1","BRUMBIES","FORCE","ATS","2ND","Ryan Lonergan","Halfback","One off the Ruck"],["2/14/2026","1","FORCE","BRUMBIES","ATS","2ND","Franco Molina","2nd Row","Hands"],["2/14/2026","1","BRUMBIES","FORCE","ATS","2ND","Declan Meredith","Flyhalf","Cut Out"],["2/14/2026","1","BRUMBIES","FORCE","ATS","2ND","Corey Toole","Right Wing","Intercept"],["2/14/2026","1","FORCE","BRUMBIES","ATS","2ND","Carlo Tizzano","Flanker","Line Out"],["2/14/2026","1","BRUMBIES","FORCE","ATS","2ND","Charlie Cale","Number 8","Quick Tap"],["2/14/2026","1","BRUMBIES","FORCE","LAST","2ND","Ollie Sapsford","Left Wing","Pick & Go"]];
+const TSM_RAW = [
+["2/13/2026","1","HIGHLANDERS","CRUSADERS","FIRST","1ST","Caleb Tangitau","Right Wing","Set Piece"],
+["2/13/2026","1","CRUSADERS","HIGHLANDERS","ATS","1ST","Noah Hotham","Halfback","Pick & Go"],
+["2/13/2026","1","HIGHLANDERS","CRUSADERS","ATS","2ND","Angus Taavao","Bench Fwd","One off the Ruck"],
+["2/13/2026","1","HIGHLANDERS","CRUSADERS","ATS","2ND","Jonah Lowe","Outside Centre","Hands"],
+["2/13/2026","1","CRUSADERS","HIGHLANDERS","LAST","2ND","Will Jordan","Bench Back","Set Piece"],
+["2/13/2026","1","WARATAHS","REDS","FIRST","1ST","Clem Halaholo","Flanker","Pick & Go"],
+["2/13/2026","1","REDS","WARATAHS","ATS","1ST","Tim Ryan","Left Wing","Kick"],
+["2/13/2026","1","WARATAHS","REDS","ATS","1ST","Max Jorgensen","Left Wing","Counter Attack"],
+["2/13/2026","1","REDS","WARATAHS","ATS","2ND","Joe Brial","Flanker","Hands"],
+["2/13/2026","1","WARATAHS","REDS","ATS","2ND","Isaac Kailea","Bench Fwd","One off the Ruck"],
+["2/13/2026","1","WARATAHS","REDS","ATS","2ND","Max Jorgensen","Left Wing","Kick"],
+["2/13/2026","1","WARATAHS","REDS","LAST","2ND","Teddy Wilson","Bench Back","Pick & Go"],
+["2/14/2026","1","CHIEFS","BLUES","FIRST","1ST","Tupou Vaai","2nd Row","One off the Ruck"],
+["2/14/2026","1","BLUES","CHIEFS","ATS","1ST","Zarn Sullivan","Fullback","One off the Ruck"],
+["2/14/2026","1","BLUES","CHIEFS","ATS","2ND","Dalton Papalii","Flanker","One off the Ruck"],
+["2/14/2026","1","CHIEFS","BLUES","ATS","2ND","Samisoni Taukeiaho","Hooker","Line Out"],
+["2/14/2026","1","CHIEFS","BLUES","LAST","2ND","Cortez Ratima","Bench Back","Short Ball"],
+["2/14/2026","1","MOANA PASIFIKA","DRUA","FIRST","1ST","Semisi Tupou Taeiloa","Number 8","Pick & Go"],
+["2/14/2026","1","MOANA PASIFIKA","DRUA","ATS","1ST","Miracle Faiilagi","Flanker","One off the Ruck"],
+["2/14/2026","1","MOANA PASIFIKA","DRUA","ATS","1ST","Miracle Faiilagi","Flanker","Line Out"],
+["2/14/2026","1","DRUA","MOANA PASIFIKA","ATS","1ST","Tuidraki Samusamuvodre","Outside Centre","One off the Ruck"],
+["2/14/2026","1","MOANA PASIFIKA","DRUA","ATS","1ST","Tevita Ofa","Right Wing","Set Piece"],
+["2/14/2026","1","DRUA","MOANA PASIFIKA","ATS","1ST","Kitione Salawa","Flanker","Hands"],
+["2/14/2026","1","MOANA PASIFIKA","DRUA","ATS","2ND","Miracle Faiilagi","Flanker","Hands"],
+["2/14/2026","1","DRUA","MOANA PASIFIKA","ATS","2ND","Ilaisa Droasese","Fullback","Hands"],
+["2/14/2026","1","DRUA","MOANA PASIFIKA","ATS","2ND","Temo Mayanavanua","2nd Row","One off the Ruck"],
+["2/14/2026","1","MOANA PASIFIKA","DRUA","LAST","2ND","Ofa Tauatevalu","Bench Fwd","Pick & Go"],
+["2/14/2026","1","FORCE","BRUMBIES","FIRST","1ST","Vaiolini Ekuasi","Flanker","Pick & Go"],
+["2/14/2026","1","BRUMBIES","FORCE","ATS","1ST","Charlie Cale","Number 8","Hands"],
+["2/14/2026","1","BRUMBIES","FORCE","ATS","1ST","Declan Meredith","Flyhalf","One off the Ruck"],
+["2/14/2026","1","BRUMBIES","FORCE","ATS","2ND","Rhys Van Nek","Prop","One off the Ruck"],
+["2/14/2026","1","BRUMBIES","FORCE","ATS","2ND","Ryan Lonergan","Halfback","One off the Ruck"],
+["2/14/2026","1","FORCE","BRUMBIES","ATS","2ND","Franco Molina","2nd Row","Hands"],
+["2/14/2026","1","BRUMBIES","FORCE","ATS","2ND","Declan Meredith","Flyhalf","Cut Out"],
+["2/14/2026","1","BRUMBIES","FORCE","ATS","2ND","Corey Toole","Right Wing","Intercept"],
+["2/14/2026","1","FORCE","BRUMBIES","ATS","2ND","Carlo Tizzano","Flanker","Line Out"],
+["2/14/2026","1","BRUMBIES","FORCE","ATS","2ND","Charlie Cale","Number 8","Quick Tap"],
+["2/14/2026","1","BRUMBIES","FORCE","LAST","2ND","Ollie Sapsford","Left Wing","Pick & Go"],
+["2/20/2026","2","MOANA PASIFIKA","HURRICANES","FIRST","1ST","Tuna Tuitama","Left Wing","Kick"],
+["2/20/2026","2","HURRICANES","MOANA PASIFIKA","ATS","1ST","Fehi Fineanganofo","Left Wing","Set Piece"],
+["2/20/2026","2","HURRICANES","MOANA PASIFIKA","ATS","1ST","Josh Moorby","Right Wing","Cut Out"],
+["2/20/2026","2","HURRICANES","MOANA PASIFIKA","ATS","1ST","Fehi Fineanganofo","Left Wing","Set Piece"],
+["2/20/2026","2","HURRICANES","MOANA PASIFIKA","ATS","1ST","Fehi Fineanganofo","Left Wing","Hands"],
+["2/20/2026","2","HURRICANES","MOANA PASIFIKA","ATS","1ST","Josh Moorby","Right Wing","Hands"],
+["2/20/2026","2","HURRICANES","MOANA PASIFIKA","ATS","2ND","Brayden Iose","Number 8","Hands"],
+["2/20/2026","2","MOANA PASIFIKA","HURRICANES","ATS","2ND","Patrick Pellegrini","Flyhalf","Set Piece"],
+["2/20/2026","2","HURRICANES","MOANA PASIFIKA","ATS","2ND","Brayden Iose","Number 8","Short Ball"],
+["2/20/2026","2","HURRICANES","MOANA PASIFIKA","LAST","2ND","Billy Proctor","Bench Back","Short Ball"],
+["2/20/2026","2","WARATAHS","DRUA","FIRST","1ST","Charlie Gamble","Flanker","Pick & Go"],
+["2/20/2026","2","DRUA","WARATAHS","ATS","1ST","Taniela Rakuro","Left Wing","Set Piece"],
+["2/20/2026","2","WARATAHS","DRUA","ATS","1ST","Max Jorgensen","Left Wing","Cut Out"],
+["2/20/2026","2","WARATAHS","DRUA","ATS","2ND","Ioane Moananu","Bench Fwd","Pick & Go"],
+["2/20/2026","2","WARATAHS","DRUA","ATS","2ND","Angus Blyth","Bench Fwd","Kick"],
+["2/20/2026","2","WARATAHS","DRUA","ATS","2ND","Ioane Moananu","Bench Fwd","Line Out"],
+["2/20/2026","2","WARATAHS","DRUA","LAST","2ND","Max Jorgensen","Left Wing","Kick"],
+["2/21/2026","2","HIGHLANDERS","CHIEFS","FIRST","1ST","Jona Nareki","Left Wing","Cut Out"],
+["2/21/2026","2","CHIEFS","HIGHLANDERS","ATS","1ST","Samisoni Taukeiaho","Hooker","Line Out"],
+["2/21/2026","2","CHIEFS","HIGHLANDERS","ATS","2ND","Leroy Carter","Left Wing","Kick"],
+["2/21/2026","2","CHIEFS","HIGHLANDERS","ATS","2ND","Samisoni Taukeiaho","Hooker","Line Out"],
+["2/21/2026","2","HIGHLANDERS","CHIEFS","ATS","2ND","Caleb Tangitau","Right Wing","Counter Attack"],
+["2/21/2026","2","HIGHLANDERS","CHIEFS","LAST","2ND","Veveni Lasaqa","Bench Fwd","Cut Out"],
+["2/21/2026","2","BLUES","FORCE","FIRST","1ST","Josh Fusitua","Prop","Pick & Go"],
+["2/21/2026","2","FORCE","BLUES","ATS","1ST","Harry Johnson-Holmes","Prop","Pick & Go"],
+["2/21/2026","2","BLUES","FORCE","ATS","1ST","Stephen Perofeta","Flyhalf","One off the Ruck"],
+["2/21/2026","2","FORCE","BLUES","ATS","1ST","Carlo Tizzano","Flanker","Pick & Go"],
+["2/21/2026","2","BLUES","FORCE","ATS","2ND","Zarn Sullivan","Fullback","Cut Out"],
+["2/21/2026","2","BLUES","FORCE","ATS","2ND","Cole Forbes","Right Wing","Hands"],
+["2/21/2026","2","FORCE","BLUES","ATS","2ND","Bayley Kuenzle","Left Wing","One off the Ruck"],
+["2/21/2026","2","BLUES","FORCE","ATS","2ND","Josh Beehre","2nd Row","One off the Ruck"],
+["2/21/2026","2","FORCE","BLUES","LAST","2ND","Ben Donaldson","Flyhalf","Pick & Go"],
+["2/22/2026","2","CRUSADERS","BRUMBIES","FIRST","1ST","David Havili","Inside Centre","One off the Ruck"],
+["2/22/2026","2","BRUMBIES","CRUSADERS","ATS","1ST","Andy Muirhead","Fullback","One off the Ruck"],
+["2/22/2026","2","CRUSADERS","BRUMBIES","ATS","1ST","George Bell","Hooker","Kick"],
+["2/22/2026","2","BRUMBIES","CRUSADERS","ATS","1ST","James Slipper","Prop","Hands"],
+["2/22/2026","2","BRUMBIES","CRUSADERS","ATS","1ST","Charlie Cale","Number 8","Pick & Go"],
+["2/22/2026","2","BRUMBIES","CRUSADERS","ATS","2ND","Kadin Pritchard","Outside Centre","Kick"],
+["2/22/2026","2","CRUSADERS","BRUMBIES","ATS","2ND","Sevu Reece","Left Wing","Cut Out"],
+["2/22/2026","2","BRUMBIES","CRUSADERS","ATS","2ND","Charlie Cale","Number 8","Hands"],
+["2/22/2026","2","CRUSADERS","BRUMBIES","ATS","2ND","Leicester Faingaanuku","Bench Back","One off the Ruck"],
+["2/22/2026","2","BRUMBIES","CRUSADERS","ATS","2ND","Liam Bowron","Bench Fwd","Line Out"],
+["2/22/2026","2","BRUMBIES","CRUSADERS","ATS","2ND","Rob Valetini","Flanker","One off the Ruck"],
+["2/22/2026","2","BRUMBIES","CRUSADERS","LAST","2ND","Corey Toole","Right Wing","Hands"]
+];
 
 </script>
 <script>
@@ -240,20 +323,20 @@ function computeStreaks(game) {
   const POSITIVE_KEYS = new Set(['win','linecover','ptsover']);
 
   const teamStreakTypes = [
-    {key:'win', label:'Win', check:(team,g)=>{ const isT1=g.t1===team; return (isT1?g.s1:g.s2)>(isT1?g.s2:g.s1); }},
-    {key:'loss', label:'Loss', check:(team,g)=>{ const isT1=g.t1===team; return (isT1?g.s1:g.s2)<(isT1?g.s2:g.s1); }},
-    {key:'linecover', label:'Line Cover', check:(team,g,gl)=>{
+    {key:'win', check:(team,g)=>{ const isT1=g.t1===team; return (isT1?g.s1:g.s2)>(isT1?g.s2:g.s1); }},
+    {key:'loss', check:(team,g)=>{ const isT1=g.t1===team; return (isT1?g.s1:g.s2)<(isT1?g.s2:g.s1); }},
+    {key:'linecover', check:(team,g,gl)=>{
       if (!gl||gl<=0) return null;
       const isT1=g.t1===team; const margin=(isT1?g.s1:g.s2)-(isT1?g.s2:g.s1);
       return team===g.fav ? margin>gl : margin>-gl;
     }},
-    {key:'linemiss', label:'Line Miss', check:(team,g,gl)=>{
+    {key:'linemiss', check:(team,g,gl)=>{
       if (!gl||gl<=0) return null;
       const isT1=g.t1===team; const margin=(isT1?g.s1:g.s2)-(isT1?g.s2:g.s1);
       return team===g.fav ? margin<=gl : margin<=-gl;
     }},
-    {key:'ptsover', label:'Pts Over', check:(team,g,gl,fav,gp)=>{ if (!gp||gp<=0) return null; return g.tp>gp; }},
-    {key:'ptsunder', label:'Pts Under', check:(team,g,gl,fav,gp)=>{ if (!gp||gp<=0) return null; return g.tp<=gp; }},
+    {key:'ptsover', check:(team,g,gl,fav,gp)=>{ if (!gp||gp<=0) return null; return g.tp>gp; }},
+    {key:'ptsunder', check:(team,g,gl,fav,gp)=>{ if (!gp||gp<=0) return null; return g.tp<=gp; }},
   ];
 
   const teamFilters = [
@@ -275,10 +358,29 @@ function computeStreaks(game) {
         let count=0;
         for (const g of reversed) { const r=st.check(team,g,game.lh,game.fav,game.ph); if(r===null)continue; if(r)count++;else break; }
         if (count>=5) {
-          const filterLabel=tf.key==='ha'?(isT1Side?'Home':'Away'):(tf.key==='favund'?(team===game.fav?'as Favourite':'as Underdog'):tf.label);
+          const ha=isT1Side?'Home':'Away';
+          const fu=team===game.fav?'Favourite':'Underdog';
+          // Build descriptive label based on streak type + filter
+          let streakLabel;
+          if (st.key==='win') {
+            if (tf.key==='all') streakLabel='Winning Streak';
+            else if (tf.key==='ha') streakLabel=ha+' Wins';
+            else if (tf.key==='favund') streakLabel='Wins as '+fu;
+            else streakLabel='Winning Streak';
+          } else if (st.key==='loss') {
+            if (tf.key==='all') streakLabel='Losing Streak';
+            else if (tf.key==='ha') streakLabel=ha+' Losses';
+            else if (tf.key==='favund') streakLabel='Losses as '+fu;
+            else streakLabel='Losing Streak';
+          } else if (st.key==='linecover') { streakLabel='Line Covered';
+          } else if (st.key==='linemiss') { streakLabel='Line Failed';
+          } else if (st.key==='ptsover') { streakLabel='Points Over';
+          } else if (st.key==='ptsunder') { streakLabel='Points Under';
+          } else { streakLabel=st.key; }
+          const filterDetail=tf.key==='all'?'':(tf.key==='ha'?'':(tf.key==='favund'?'':(tf.key==='venue'?tf.label:(tf.key==='h2h'?'H2H':''))));
           const last10=reversed.slice(0,10);
           streaks.push({type:'team',team,count,streakKey:st.key,
-            label:st.label,detail:tf.key==='all'?'':filterLabel,
+            label:streakLabel,detail:filterDetail,
             side:tIdx,positive:POSITIVE_KEYS.has(st.key),
             games:last10,streakCount:count,
             showMargin:st.key==='linecover'||st.key==='linemiss',
@@ -547,8 +649,7 @@ function StreakTile({s}) {
         <div className="stile-info">
           <div className="stile-label" style={{color:accent}}>{s.label}</div>
           {isPlayer&&<div className="stile-player" style={{color:'var(--t1)'}}>{s.player}</div>}
-          <div className="stile-detail">{abbr(s.team)}{s.detail?' · '+s.detail:''}</div>
-          <div className="stile-team" style={{color:'var(--t3)',fontSize:9,marginTop:2}}>{s.team}</div>
+          <div className="stile-detail">{s.team}{s.detail?' · '+s.detail:''}</div>
         </div>
         <span className={"arr"+(open?" open":"")} style={{color:'var(--t3)',fontSize:10,flexShrink:0}}>&#9660;</span>
       </div>
